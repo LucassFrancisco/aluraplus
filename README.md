@@ -1,2 +1,4 @@
 # aluraplus
-projeto criado a partir das vídeo aula do alura
+> status: finalizado
+
+projeto criado a partir das video aula do alura
